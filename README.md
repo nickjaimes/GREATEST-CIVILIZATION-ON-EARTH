@@ -232,3 +232,30 @@ Digital echoes of ancient wisdom, reborn as systems for tomorrow
 
 </div>
 
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `MAIN`
+2. `The Civilization of Norte Chico: America's First Civilization/`
+   - `🏔️ The Caral Resonance Engine: Deep Dive Implementation`
+   - `README`
+   - `🌄 The Dawn of Andean Civilization`
+3. `The Digital Pantheon: Principles from Forgotten Civilizations`
+4. `The Indus Valley Digital Reincarnation:/`
+   - `CONCEPTUAL ARCHITECTURE TO PRACTICAL IMPLEMENTATION`
+   - `DEEPER TECHNICAL IMPLEMENTATION`
+   - `The Indus Valley Digital Reincarnation: The CIVIC OS`
+5. `THE KINGDOM OF KUSH/`
+   - `IMPLEMENTATION`
+   - `Kingdom of Kush Digital Reincarnation: MEROË DIGITAL FORGE`
+6. `THE MAYAN CIVILIZATION`
+7. `The Minoan Digital Reincarnation`
+8. `THE MISSISSIPPIAN  CULTURE`
+9. `The Nabatean Digital Reincarnation: PETRA DATA OASIS`
+10. `⚔️ The Hittite Digital Reincarnation: HATTUSA CODEX/`
+   - `DEEP DIVE IMPLEMENTATION`
+   - `A Constitutional Protocol Framework for Digital Law and Diplomacy`
+   - `README`
+11. `🌌 FROM ANCIENT REVELATION TO DIGITAL INCARNATION`
